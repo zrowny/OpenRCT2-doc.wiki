@@ -1,0 +1,12 @@
+Footpath Surface Object Properties
+==================================
+
+isQueue : ``boolean``
+	True if path surface is for a queue
+
+noSlopeRailings : ``boolean``
+	True if path has no railings on slopes
+
+editorOnly : ``boolean``
+	True if path is normally only available in the scenario editor
+
