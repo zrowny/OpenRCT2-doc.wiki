@@ -1,5 +1,12 @@
-Footpath Object Properties
+OpenRCT2 JSON Footpath Object Description
 =========================================
+
+.. contents::
+
+This object type is deprecated and should not be used for new objects. It has been split up into `Footpath Railings <Footpath-Railings>`__ and `Footpath Surface <Footpath-Surface>`__.
+
+Properties
+------------
 
 supportType : ``enum (of string or integer)`` : *required*
 	Type of supports used for path (0=Box,1=Pole)
@@ -20,4 +27,3 @@ hasElevatedPathImages : ``boolean``
 
 editorOnly : ``boolean``
 	True if path is normally only available in the scenario editor
-
