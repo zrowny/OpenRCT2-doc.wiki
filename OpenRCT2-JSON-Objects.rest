@@ -12,31 +12,26 @@ Properties
 **********
 
 id : ``string`` : *required*
-    **Description:** OpenRCT2 id of the object. This should be formatted as ``objectsource.objecttype.objectname`` or similar. This value MUST be universally unique.
+    OpenRCT2 id of the object. This should be formatted as ``objectsource.objecttype.objectname`` or similar. This value MUST be universally unique.
 
 authors : ``array of string(s)`` : *required*
-    **Description:** Array containing the authors of the object
+    Array containing the authors of the object
     
     items : ``string``
-        **Description:** The name of (one of) the author(s)
+        The name of (one of) the author(s)
 
     **Examples:**
 
     .. code:: json
 
-        [
-                "spacek531"
-        ]
+        [ "spacek531" ]
 
     .. code:: json
 
-        [
-                "Chris Sawyer",
-                "Simon Foster"
-        ]
+        [ "Chris Sawyer", "Simon Foster" ]
 
 version : ``string``
-    **Description:** Version of the object
+    Version of the object
 
     **Example:**
 
@@ -45,7 +40,7 @@ version : ``string``
         "1.0"
 
 originalId : ``string``
-    **Description:** For converted objects, this represents the original DAT header. The three sections are the flags, name, and checksum. This shouldn’t be used for new (not converted) objects.
+    For converted objects, this represents the original DAT header. The three sections are the flags, name, and checksum. This shouldn’t be used for new (not converted) objects.
 
     **Examples:**
 
@@ -58,40 +53,40 @@ originalId : ``string``
         "0A188A80|4X4     |0DB8676C"
 
 sourceGame : ``string or array of strings``
-    **Description:** The source(s) of the object. Either a single string or an array containing multiple sources
+    The source(s) of the object. Either a single string or an array containing multiple sources
 
     Sources must be one of: ``"rct1"``, ``"rct1aa"``, ``"rct1ll"``, ``"rct2"``, ``"rct2ww"``, ``"rct2tt"``, ``"official"``, or ``"custom"``
 
 objectType : ``string``
-    **Description:** The type of the object. This affects what will go in the ``properties`` field. See the respective pages for each object type.
+    The type of the object. This affects what will go in the ``properties`` field. See the respective pages for each object type.
     
     Must be one of: ``"ride"``, ``"footpath"``, ``"footpath_banner"``, ``"footpath_item"``, ``"scenery_small"``, ``"scenery_large"``, ``"scenery_wall"``, ``"scenery_group"``, ``"park_entrance"``, ``"water"``, ``"terrain_surface"``, ``"terrain_edge"``, ``"station"``, ``"music"``, ``"footpath_surface"``, or ``"footpath_railings"``
 
 images : ``array``
-    **Description:** A list describing the images for the object
+    A list describing the images for the object
 
     item : ``object``
-        **Description:** A description of a single image
+        A description of a single image
 
         path : ``string``
-            **Description:** The relative path to a png file.
+            The relative path to a png file.
         
         x : ``integer``
-            **Description:** The image’s x-offset.
+            The image’s x-offset.
         
         y : ``integer``
-            **Description:** The image’s y-offset.
+            The image’s y-offset.
 
         format : ``string``
-            **Description:** If set to ``"raw"``, this image will not be run-length encoded (rare).
+            If set to ``"raw"``, this image will not be run-length encoded (rare).
 
         keepPalette : ``boolean`` : *proposed*
-            **Description:** If true, OpenRCT2 will assume the png file is already paletted correctly, and will just read the palette indexes without looking at colors.
+            If true, OpenRCT2 will assume the png file is already paletted correctly, and will just read the palette indexes without looking at colors.
     
     *or*
 
     item : ``string``
-        **Description:** The source of the image. This can be an indexed ranged
+        The source of the image. This can be an indexed ranged
         into a DAT file (such as G1.DAT or an object .DAT). Otherwise, it can be
         a relative path to a png file (equivalent to the ``object`` form with
         this as the ``path``, and everything else default).
@@ -101,25 +96,40 @@ images : ``array``
     .. code:: json
 
         [
-            {
-                "path": "images/preview.png",
-                "x": 0,
-                "y": 0
-            }
+            { "path": "images/0.png", "x": 0, "y": 0 },
+            { "path": "images/1.png", "x": 0, "y": 0 },
+            { "path": "images/2.png", "x": 0, "y": 0 },
+            { "path": "images/3.png", "x": 0, "y": 0 }
         ]
 
     .. code:: json
 
-        [
-            "$RCT2:OBJDATA/TLP.DAT[0..3]"
-        ]
+        [ "$RCT2:OBJDATA/TLP.DAT[0..3]" ]
     
     .. code:: json
 
-        [
-            "$G1[5595]",
-            "$G1[1663..1746]"
-        ]
+        [ "$G1[5595]", "$G1[1663..1746]" ]
+
+
+
+strings : object
+    Contains the various strings used for the object
+
+    name : object
+        Contains the name of the object in all the different
+        supported languages
+
+        en-GB : string
+            The string in English. Add other entries for other
+            languages
+
+    description : object
+        Contains a short description of the object in all the
+        different supported languages
+    
+    capacity : object
+        For rides, this contains text describing the capacity
+        in all the different supported languages
 
 
 Example
@@ -157,6 +167,8 @@ Example
             }
         }
     }
+        
+
 
 Object Types
 ------------
