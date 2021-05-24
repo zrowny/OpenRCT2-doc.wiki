@@ -63,7 +63,7 @@ sourceGame : ``string or array of strings``
     Sources must be one of: ``"rct1"``, ``"rct1aa"``, ``"rct1ll"``, ``"rct2"``, ``"rct2ww"``, ``"rct2tt"``, ``"official"``, or ``"custom"``
 
 objectType : ``string``
-    **Description:** The type of the object
+    **Description:** The type of the object. This affects what will go in the ``properties`` field. See the respective pages for each object type.
     
     Must be one of: ``"ride"``, ``"footpath"``, ``"footpath_banner"``, ``"footpath_item"``, ``"scenery_small"``, ``"scenery_large"``, ``"scenery_wall"``, ``"scenery_group"``, ``"park_entrance"``, ``"water"``, ``"terrain_surface"``, ``"terrain_edge"``, ``"station"``, ``"music"``, ``"footpath_surface"``, or ``"footpath_railings"``
 
@@ -134,7 +134,7 @@ Example
         "originalId": "0A188D81|TCK     |7C2FC2BB",
         "sourceGame": ["rct2", "rct1"],
         "objectType": "scenery_small",
-        "properties": { ... },
+        "properties": {  },
         "images": ["$RCT2:OBJDATA/TCK.DAT[0..115]"],
         "strings": {
             "name": {
@@ -163,9 +163,19 @@ Object Types
 
 This is a list of object types. See the respective pages for more information
 
-* `Park Entrance <parkentrance.rst>`__
-* `Footpath <footpath.rst>`__
-* `Footpath Railings <footpathrailings.rst>`__
-* `Footpath Surface <footpathsurface.rst>`__
-* `Music <music.rst>`__
-* `Ride <ride.rst>`__
+* `Park Entrance <Park-Entrance>`__
+* `Footpath <Footpath>`__
+* `Footpath Railings <Footpath-Railings>`__
+* `Footpath Surface <Footpath-Surface>`__
+* `Music <Music>`__
+* `Ride <Ride>`__
+* `Scenery Group <Scenery-Group>`__
+* `Footpath-Banner <Footpath-Banner>`__
+* `Footpath-Item <Footpath-Item>`__
+* `Large-Scenery <Large-Scenery>`__
+* `Small-Scenery <Small-Scenery>`__
+* `Wall <Wall>`__
+* `Station <Station>`__
+* `Terrain-Edge <Terrain-Edge>`__
+* `Terrain-Surface <Terrain-Surface>`__
+* `Water <Water>`__
