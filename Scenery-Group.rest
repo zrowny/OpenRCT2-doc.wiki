@@ -16,7 +16,7 @@ entertainerCostumes : ``array of enum (of string)``
         Must be one of: ``"panda"``, ``"tiger"``, ``"elephant"``, ``"roman"``, ``"gorilla"``, ``"snowman"``, ``"knight"``, ``"astronaut"``, ``"bandit"``, ``"sheriff"``, ``"pirate"``,
 
 entries : ``array of string``
-    List of the objects included in this scenery group, by `id`
+    List of the objects included in this scenery group, by ``id``
 
     ***items*** : ``string``
         OpenRCT2 ``id`` of the included object.
