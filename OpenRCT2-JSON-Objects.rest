@@ -182,12 +182,12 @@ This is a list of object types. See the respective pages for more information
 * `Music <Music>`__
 * `Ride <Ride>`__
 * `Scenery Group <Scenery-Group>`__
-* `Footpath-Banner <Footpath-Banner>`__
-* `Footpath-Item <Footpath-Item>`__
-* `Large-Scenery <Large-Scenery>`__
-* `Small-Scenery <Small-Scenery>`__
+* `Footpath Banner <Footpath-Banner>`__
+* `Footpath Item <Footpath-Item>`__
+* `Large Scenery <Large-Scenery>`__
+* `Small Scenery <Small-Scenery>`__
 * `Wall <Wall>`__
 * `Station <Station>`__
-* `Terrain-Edge <Terrain-Edge>`__
-* `Terrain-Surface <Terrain-Surface>`__
+* `Terrain Edge <Terrain-Edge>`__
+* `Terrain Surface <Terrain-Surface>`__
 * `Water <Water>`__
