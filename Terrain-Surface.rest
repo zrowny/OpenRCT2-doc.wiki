@@ -65,7 +65,9 @@ Properties
 ----------
 
 colour : ``enum (of string)``
-	Object color
+	The color of the surface, if it uses remappable colors in the images. This is only used for the colored grid
+	surface styles. (i.e., there's only one group of images for the 4 colored grid styles, and they use this field
+	to specify what color those images are remapped to)
 
 	Must be one of: ``"black"``, ``"grey"``, ``"white"``, ``"dark_purple"``, ``"light_purple"``, ``"bright_purple"``, 
 	``"dark_blue"``, ``"light_blue"``, ``"icy_blue"``, ``"teal"``, ``"aquamarine"``, ``"saturated_green"``, 
